@@ -1,0 +1,73 @@
+{
+  "experiment": "E9_multi_vlm_comparison",
+  "models": [
+    "GPT-4o (OpenAI)",
+    "Qwen-VL-Max (Alibaba)",
+    "Gemini 3 Flash (Google)",
+    "Claude 3.5 Sonnet (Anthropic)"
+  ],
+  "n_images": 100,
+  "n_human_raters": 3,
+  "human_human_mean_rho": 0.5879218328130354,
+  "human_human_rhos": [
+    0.43809028311658715,
+    0.729270686876937,
+    0.596404528445582
+  ],
+  "model_human_correlation": {
+    "gpt-4o": {
+      "rho": 0.5360303564330002,
+      "p": 9.066154111373107e-09,
+      "n_valid": 100
+    },
+    "qwen-vl-max-latest": {
+      "rho": 0.4750011275356385,
+      "p": 6.774816295716392e-07,
+      "n_valid": 99
+    },
+    "gemini-3-flash-preview": {
+      "rho": 0.7283977041568163,
+      "p": 1.926265654173472e-12,
+      "n_valid": 68
+    },
+    "claude-3-5-sonnet-20240620": {
+      "rho": 0.6019871016490083,
+      "p": 3.479736338043046e-11,
+      "n_valid": 100
+    }
+  },
+  "vlm_vlm_correlation": {
+    "gpt-4o\u2194qwen-vl-max-latest": 0.5660769994299011,
+    "gpt-4o\u2194gemini-3-flash-preview": 0.65211193231364,
+    "gpt-4o\u2194claude-3-5-sonnet-20240620": 0.5144374508908858,
+    "qwen-vl-max-latest\u2194gemini-3-flash-preview": 0.5056929547549456,
+    "qwen-vl-max-latest\u2194claude-3-5-sonnet-20240620": 0.4992833500803321,
+    "gemini-3-flash-preview\u2194claude-3-5-sonnet-20240620": 0.5787671580797303
+  },
+  "consensus_within_1": {
+    "all_vlms": 51,
+    "vlm_mean_vs_human": 81
+  },
+  "ranking": [
+    {
+      "rank": 1,
+      "model": "qwen-vl-max-latest",
+      "vlm_human_rho": 0.7283977041568163
+    },
+    {
+      "rank": 2,
+      "model": "qwen-vl-max-latest",
+      "vlm_human_rho": 0.6019871016490083
+    },
+    {
+      "rank": 3,
+      "model": "qwen-vl-max-latest",
+      "vlm_human_rho": 0.5360303564330002
+    },
+    {
+      "rank": 4,
+      "model": "qwen-vl-max-latest",
+      "vlm_human_rho": 0.4750011275356385
+    }
+  ]
+}

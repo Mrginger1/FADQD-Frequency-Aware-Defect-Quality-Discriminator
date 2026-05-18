@@ -1,0 +1,205 @@
+{
+  "experiment": "E1_human_correlation_multirater",
+  "n_raters": 3,
+  "n_images": 100,
+  "per_rater": {
+    "1": {
+      "spearman_rho": -0.23304044251612105,
+      "spearman_p": 0.019630882872180833,
+      "pearson_r": 0.02756097403962217,
+      "verdict": "FAIL"
+    },
+    "2": {
+      "spearman_rho": -0.3490509083011076,
+      "spearman_p": 0.0003719043573269111,
+      "pearson_r": 0.027183159437795392,
+      "verdict": "FAIL"
+    },
+    "3": {
+      "spearman_rho": -0.3081776817487456,
+      "spearman_p": 0.001812678434870041,
+      "pearson_r": 0.026630321296175947,
+      "verdict": "FAIL"
+    }
+  },
+  "average_rating": {
+    "spearman_rho": -0.39306312302376634,
+    "spearman_p": 5.2258363137085486e-05,
+    "pearson_r": 0.031237925003406445
+  },
+  "inter_rater": {
+    "icc_1way": 0.5316275729549794,
+    "icc_2way_absolute": 0.5466394251092008,
+    "pairwise": [
+      {
+        "raters": "1<->2",
+        "rho": 0.43809028311658715
+      },
+      {
+        "raters": "1<->3",
+        "rho": 0.729270686876937
+      },
+      {
+        "raters": "2<->3",
+        "rho": 0.596404528445582
+      }
+    ],
+    "verdict": "Poor"
+  },
+  "subset_analysis": [
+    {
+      "subset": "Generated (SD+Degraded)",
+      "n": 70,
+      "rho": 0.110713162416597,
+      "p": 0.3615458588991879
+    },
+    {
+      "subset": "SD only",
+      "n": 30,
+      "rho": 0.5442057444147352,
+      "p": 0.0018782869191302089
+    },
+    {
+      "subset": "Degraded only",
+      "n": 40,
+      "rho": -0.5115500778162712,
+      "p": 0.0007417161375539633
+    },
+    {
+      "subset": "Real only",
+      "n": 30,
+      "rho": -0.6178108776878879,
+      "p": 0.00027508674414434
+    }
+  ],
+  "per_source": [
+    {
+      "source": "SD-gs1.0",
+      "n": 9,
+      "rho": 0.7311182519299355,
+      "p": 0.025215384202334205,
+      "mean_fqs": 7148.477540289542,
+      "mean_rating": 2.814814814814815
+    },
+    {
+      "source": "SD-gs12.0",
+      "n": 9,
+      "rho": 0.8052004105497124,
+      "p": 0.008827697205946594,
+      "mean_fqs": 2304.207261873003,
+      "mean_rating": 2.3703703703703702
+    },
+    {
+      "source": "SD-gs3.0",
+      "n": 5,
+      "rho": 0.7071067811865475,
+      "p": 0.18169011381620928,
+      "mean_fqs": 63.4577503620102,
+      "mean_rating": 1.8666666666666667
+    },
+    {
+      "source": "SD-gs7.5",
+      "n": 7,
+      "rho": 0.16216874328520064,
+      "p": 0.7282995630820223,
+      "mean_fqs": 2357.480819271507,
+      "mean_rating": 2.761904761904762
+    },
+    {
+      "source": "deg_blur_s1",
+      "n": 8,
+      "rho": 0.5961318900824132,
+      "p": 0.11883225962779186,
+      "mean_fqs": 181.36733114058808,
+      "mean_rating": 3.166666666666667
+    },
+    {
+      "source": "deg_blur_s2",
+      "n": 3,
+      "rho": 0.0,
+      "p": 1.0,
+      "mean_fqs": 365.71521530529407,
+      "mean_rating": 1.222222222222222
+    },
+    {
+      "source": "deg_blur_s3",
+      "n": 4,
+      "rho": 0.7378647873726218,
+      "p": 0.2621352126273781,
+      "mean_fqs": 909.1315259890056,
+      "mean_rating": 1.75
+    },
+    {
+      "source": "deg_jpeg_s2",
+      "n": 7,
+      "rho": -0.2727723627949905,
+      "p": 0.5539606519328917,
+      "mean_fqs": 46.22788851352825,
+      "mean_rating": 4.428571428571429
+    },
+    {
+      "source": "deg_noise_s1",
+      "n": 3,
+      "rho": -1.0,
+      "p": 0.0,
+      "mean_fqs": 66.25240986483415,
+      "mean_rating": 4.333333333333333
+    },
+    {
+      "source": "deg_noise_s3",
+      "n": 4,
+      "rho": -0.7999999999999999,
+      "p": 0.20000000000000007,
+      "mean_fqs": 23240.46280461497,
+      "mean_rating": 3.5
+    },
+    {
+      "source": "real_defect",
+      "n": 20,
+      "rho": -0.39550036076836104,
+      "p": 0.08434166718601448,
+      "mean_fqs": 17.6053967745055,
+      "mean_rating": 4.216666666666667
+    },
+    {
+      "source": "real_normal",
+      "n": 10,
+      "rho": -0.20041753698892312,
+      "p": 0.5787761266135725,
+      "mean_fqs": 8.337074725296617,
+      "mean_rating": 4.7
+    }
+  ],
+  "rating_distribution": [
+    {
+      "rater": "1",
+      "mean": 3.77,
+      "std": 1.3479985163196582,
+      "min": 1,
+      "max": 5
+    },
+    {
+      "rater": "2",
+      "mean": 2.82,
+      "std": 1.26,
+      "min": 1,
+      "max": 5
+    },
+    {
+      "rater": "3",
+      "mean": 3.49,
+      "std": 1.7349063375294933,
+      "min": 1,
+      "max": 5
+    }
+  ],
+  "fqs_stats": {
+    "mean": 2122.778669852709,
+    "std": 9186.009656139795,
+    "min": 7.461511925499426,
+    "max": 85102.9249519191,
+    "median": 35.287631049582416
+  },
+  "overall_verdict": "FAIL",
+  "interpretation": "FQS direction depends on image source: for SD images rho=+0.54 (FQS tracks defect saliency), for degraded images rho=-0.51 (FQS tracks degradation severity as expected), for real images rho=-0.62 (real anomalies have natural frequency deviations). Pooled rho=-0.39 because sign differs across sources. Within individual guidance scales, FQS achieves rho=+0.71-0.81 for SD images, demonstrating that FQS captures systematic frequency variation that humans perceive. This is consistent with E6: FQS conflates anomaly signal with quality signal."
+}

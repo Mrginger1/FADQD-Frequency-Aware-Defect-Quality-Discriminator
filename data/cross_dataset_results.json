@@ -1,0 +1,463 @@
+{
+  "experiment": "cross_dataset_fqs",
+  "timestamp": "2026-05-09T10:59:16",
+  "elapsed_seconds": 902.8089940547943,
+  "fqs_feature_dim": 67,
+  "image_size": 256,
+  "results": {
+    "visa": {
+      "dataset": "VisA",
+      "categories_evaluated": 12,
+      "total_categories": 12,
+      "per_category": {
+        "candle": {
+          "auroc": 0.628896576142675,
+          "auroc_ci_lo": 0.5551194932191632,
+          "auroc_ci_hi": 0.6998279781484961,
+          "n_normal": 100,
+          "n_defect": 100,
+          "by_defect_type": {
+            "ko": 0.6303
+          },
+          "mean_fqs_normal": 8.458679652696855,
+          "mean_fqs_defect": 8.905866036683392
+        },
+        "capsules": {
+          "auroc": 0.7839665285070269,
+          "auroc_ci_lo": 0.7138306932379491,
+          "auroc_ci_hi": 0.8535735078017862,
+          "n_normal": 60,
+          "n_defect": 100,
+          "by_defect_type": {
+            "ko": 0.7851666666666666
+          },
+          "mean_fqs_normal": 8.505178906467087,
+          "mean_fqs_defect": 9.895404238940364
+        },
+        "cashew": {
+          "auroc": 0.9084822831595387,
+          "auroc_ci_lo": 0.8515658432211632,
+          "auroc_ci_hi": 0.9550696920182213,
+          "n_normal": 50,
+          "n_defect": 100,
+          "by_defect_type": {
+            "ko": 0.9066000000000001
+          },
+          "mean_fqs_normal": 8.642261554119461,
+          "mean_fqs_defect": 11.686127459781284
+        },
+        "chewinggum": {
+          "auroc": 0.7076171949283265,
+          "auroc_ci_lo": 0.6181621130246965,
+          "auroc_ci_hi": 0.7928369169637552,
+          "n_normal": 50,
+          "n_defect": 100,
+          "by_defect_type": {
+            "ko": 0.708
+          },
+          "mean_fqs_normal": 8.759505361033534,
+          "mean_fqs_defect": 9.644393023465575
+        },
+        "fryum": {
+          "auroc": 0.8986675803648282,
+          "auroc_ci_lo": 0.8438019995225547,
+          "auroc_ci_hi": 0.9461209601055783,
+          "n_normal": 50,
+          "n_defect": 100,
+          "by_defect_type": {
+            "ko": 0.8977999999999999
+          },
+          "mean_fqs_normal": 8.611942902168158,
+          "mean_fqs_defect": 11.801440551788584
+        },
+        "macaroni1": {
+          "auroc": 0.5880110812477793,
+          "auroc_ci_lo": 0.5059361696814499,
+          "auroc_ci_hi": 0.6702156606219579,
+          "n_normal": 100,
+          "n_defect": 100,
+          "by_defect_type": {
+            "ko": 0.5873999999999999
+          },
+          "mean_fqs_normal": 8.536885811542518,
+          "mean_fqs_defect": 9.138756331445158
+        },
+        "macaroni2": {
+          "auroc": 0.3874488996720131,
+          "auroc_ci_lo": 0.310321801988122,
+          "auroc_ci_hi": 0.4681849154135338,
+          "n_normal": 100,
+          "n_defect": 100,
+          "by_defect_type": {
+            "ko": 0.38809999999999995
+          },
+          "mean_fqs_normal": 8.564344901119757,
+          "mean_fqs_defect": 8.294124542436535
+        },
+        "pcb1": {
+          "auroc": 0.7871459827942494,
+          "auroc_ci_lo": 0.7226667156756713,
+          "auroc_ci_hi": 0.8511286705345094,
+          "n_normal": 100,
+          "n_defect": 100,
+          "by_defect_type": {
+            "ko": 0.7867
+          },
+          "mean_fqs_normal": 8.404057044026993,
+          "mean_fqs_defect": 10.665780477519395
+        },
+        "pcb2": {
+          "auroc": 0.9367119266812661,
+          "auroc_ci_lo": 0.898586050011251,
+          "auroc_ci_hi": 0.968689585482877,
+          "n_normal": 100,
+          "n_defect": 100,
+          "by_defect_type": {
+            "ko": 0.9363000000000001
+          },
+          "mean_fqs_normal": 8.434126235439285,
+          "mean_fqs_defect": 11.958279577652815
+        },
+        "pcb3": {
+          "auroc": 0.7223776059988307,
+          "auroc_ci_lo": 0.6504335551522484,
+          "auroc_ci_hi": 0.7891152597402598,
+          "n_normal": 101,
+          "n_defect": 100,
+          "by_defect_type": {
+            "ko": 0.7231683168316831
+          },
+          "mean_fqs_normal": 8.531820559029754,
+          "mean_fqs_defect": 9.464351785835426
+        },
+        "pcb4": {
+          "auroc": 0.8774413265347409,
+          "auroc_ci_lo": 0.8246991845505445,
+          "auroc_ci_hi": 0.9248264761051722,
+          "n_normal": 101,
+          "n_defect": 100,
+          "by_defect_type": {
+            "ko": 0.8774257425742574
+          },
+          "mean_fqs_normal": 8.578021843951687,
+          "mean_fqs_defect": 10.727907371328271
+        },
+        "pipe_fryum": {
+          "auroc": 0.7806438863821421,
+          "auroc_ci_lo": 0.698683878269173,
+          "auroc_ci_hi": 0.8527094434129417,
+          "n_normal": 50,
+          "n_defect": 100,
+          "by_defect_type": {
+            "ko": 0.7796000000000001
+          },
+          "mean_fqs_normal": 8.849602433638923,
+          "mean_fqs_defect": 13.140609044326471
+        }
+      },
+      "overall_auroc": 0.7609082398316347,
+      "overall_auroc_ci_lo": 0.7409817336639183,
+      "overall_auroc_ci_hi": 0.7804504298707197,
+      "mean_per_category_auroc": 0.7506175727011182,
+      "n_total_images": 2162
+    },
+    "btad": {
+      "dataset": "BTAD",
+      "categories_evaluated": 3,
+      "total_categories": 3,
+      "per_category": {
+        "01": {
+          "auroc": 0.947264821132856,
+          "auroc_ci_lo": 0.8929998106060606,
+          "auroc_ci_hi": 0.9876179314429121,
+          "n_normal": 21,
+          "n_defect": 49,
+          "by_defect_type": {
+            "ko": 0.9465500485908648
+          },
+          "mean_fqs_normal": 9.074579419241278,
+          "mean_fqs_defect": 15.235726552011783
+        },
+        "02": {
+          "auroc": 0.8045078973664331,
+          "auroc_ci_lo": 0.7373799160713431,
+          "auroc_ci_hi": 0.8647542099659566,
+          "n_normal": 30,
+          "n_defect": 200,
+          "by_defect_type": {
+            "ko": 0.805
+          },
+          "mean_fqs_normal": 9.080418086053013,
+          "mean_fqs_defect": 68.42910011857319
+        },
+        "03": {
+          "auroc": 0.9989790477516365,
+          "auroc_ci_lo": 0.9968108177063402,
+          "auroc_ci_hi": 1.0,
+          "n_normal": 400,
+          "n_defect": 41,
+          "by_defect_type": {
+            "ko": 0.9989634146341464
+          },
+          "mean_fqs_normal": 9.499168733662321,
+          "mean_fqs_defect": 19.13515863467117
+        }
+      },
+      "overall_auroc": 0.8142480964910316,
+      "overall_auroc_ci_lo": 0.7772435267053371,
+      "overall_auroc_ci_hi": 0.8488488151344702,
+      "mean_per_category_auroc": 0.9169172554169753,
+      "n_total_images": 741
+    },
+    "mvtec_ad": {
+      "dataset": "MVTec AD",
+      "categories_evaluated": 15,
+      "total_categories": 15,
+      "per_category": {
+        "bottle": {
+          "auroc": 0.7942495700934391,
+          "auroc_ci_lo": 0.6869529383659819,
+          "auroc_ci_hi": 0.8863248847926268,
+          "n_normal": 20,
+          "n_defect": 63,
+          "by_defect_type": {
+            "broken_large": 0.855,
+            "contamination": 0.8261904761904763,
+            "broken_small": 0.7090909090909092
+          },
+          "mean_fqs_normal": 11.063083588024169,
+          "mean_fqs_defect": 14.429141998145866
+        },
+        "cable": {
+          "auroc": 0.6215344970920614,
+          "auroc_ci_lo": 0.5304319039684893,
+          "auroc_ci_hi": 0.7088897377853235,
+          "n_normal": 58,
+          "n_defect": 92,
+          "by_defect_type": {
+            "cable_swap": 0.3936781609195402,
+            "cut_inner_insulation": 0.458128078817734,
+            "missing_wire": 0.5810344827586207,
+            "poke_insulation": 0.596551724137931,
+            "missing_cable": 0.7313218390804598,
+            "cut_outer_insulation": 0.8034482758620689,
+            "bent_wire": 0.6631299734748011,
+            "combined": 0.8072100313479624
+          },
+          "mean_fqs_normal": 10.087381193784749,
+          "mean_fqs_defect": 11.10512420935244
+        },
+        "capsule": {
+          "auroc": 0.7542210318481293,
+          "auroc_ci_lo": 0.6504605051480051,
+          "auroc_ci_hi": 0.8493803228021978,
+          "n_normal": 23,
+          "n_defect": 109,
+          "by_defect_type": {
+            "faulty_imprint": 0.725296442687747,
+            "crack": 0.7655954631379962,
+            "scratch": 0.6370510396975424,
+            "squeeze": 0.9934782608695651,
+            "poke": 0.6728778467908902
+          },
+          "mean_fqs_normal": 9.904526569750132,
+          "mean_fqs_defect": 13.778120078922447
+        },
+        "carpet": {
+          "auroc": 0.4079124752787467,
+          "auroc_ci_lo": 0.2942528735632184,
+          "auroc_ci_hi": 0.5309537009812926,
+          "n_normal": 28,
+          "n_defect": 89,
+          "by_defect_type": {
+            "hole": 0.4831932773109244,
+            "cut": 0.39495798319327735,
+            "thread": 0.5338345864661654,
+            "metal_contamination": 0.09663865546218488,
+            "color": 0.5018796992481203
+          },
+          "mean_fqs_normal": 18.294377008996758,
+          "mean_fqs_defect": 14.767651786184429
+        },
+        "grid": {
+          "auroc": 0.7684788410177712,
+          "auroc_ci_lo": 0.6257523148148147,
+          "auroc_ci_hi": 0.8840433802946875,
+          "n_normal": 21,
+          "n_defect": 57,
+          "by_defect_type": {
+            "thread": 0.9264069264069265,
+            "broken": 0.7738095238095237,
+            "bent": 0.7380952380952381,
+            "glue": 0.6926406926406926,
+            "metal_contamination": 0.7012987012987012
+          },
+          "mean_fqs_normal": 9.90694305860396,
+          "mean_fqs_defect": 12.971190614833349
+        },
+        "hazelnut": {
+          "auroc": 0.8780989601089533,
+          "auroc_ci_lo": 0.812270412311266,
+          "auroc_ci_hi": 0.9361335926476767,
+          "n_normal": 40,
+          "n_defect": 70,
+          "by_defect_type": {
+            "hole": 0.8916666666666667,
+            "cut": 0.7367647058823529,
+            "crack": 0.8777777777777779,
+            "print": 1.0
+          },
+          "mean_fqs_normal": 9.170073313181552,
+          "mean_fqs_defect": 25.04568537793799
+        },
+        "leather": {
+          "auroc": 0.6635134596241006,
+          "auroc_ci_lo": 0.5582187857961055,
+          "auroc_ci_hi": 0.76844375316616,
+          "n_normal": 32,
+          "n_defect": 92,
+          "by_defect_type": {
+            "cut": 0.5460526315789473,
+            "fold": 0.8621323529411765,
+            "glue": 0.6480263157894737,
+            "poke": 0.7621527777777778,
+            "color": 0.5197368421052632
+          },
+          "mean_fqs_normal": 25.77476511554294,
+          "mean_fqs_defect": 37.47249978618309
+        },
+        "metal_nut": {
+          "auroc": 0.4693632611614404,
+          "auroc_ci_lo": 0.35253230926779316,
+          "auroc_ci_hi": 0.5888192461542419,
+          "n_normal": 22,
+          "n_defect": 93,
+          "by_defect_type": {
+            "scratch": 0.2628458498023716,
+            "bent": 0.34363636363636363,
+            "flip": 1.0,
+            "color": 0.2727272727272727
+          },
+          "mean_fqs_normal": 11.664119697987184,
+          "mean_fqs_defect": 18.849317327364403
+        },
+        "pill": {
+          "auroc": 0.7135420435705826,
+          "auroc_ci_lo": 0.5969005033334805,
+          "auroc_ci_hi": 0.8155,
+          "n_normal": 26,
+          "n_defect": 141,
+          "by_defect_type": {
+            "pill_type": 0.982905982905983,
+            "faulty_imprint": 0.680161943319838,
+            "crack": 0.650887573964497,
+            "scratch": 0.657051282051282,
+            "contamination": 0.7216117216117216,
+            "color": 0.6261538461538462,
+            "combined": 0.9049773755656108
+          },
+          "mean_fqs_normal": 9.342779447258671,
+          "mean_fqs_defect": 16.415641620653783
+        },
+        "screw": {
+          "auroc": 0.7485561001950048,
+          "auroc_ci_lo": 0.6674307065217391,
+          "auroc_ci_hi": 0.8239112538739668,
+          "n_normal": 41,
+          "n_defect": 119,
+          "by_defect_type": {
+            "thread_side": 0.7327677624602333,
+            "manipulated_front": 0.6402439024390244,
+            "scratch_neck": 0.6760975609756097,
+            "thread_top": 0.9077412513255567,
+            "scratch_head": 0.7936991869918699
+          },
+          "mean_fqs_normal": 9.44530874077258,
+          "mean_fqs_defect": 10.710471607231147
+        },
+        "tile": {
+          "auroc": 0.9018550784917286,
+          "auroc_ci_lo": 0.8405095616576559,
+          "auroc_ci_hi": 0.9482419341769239,
+          "n_normal": 33,
+          "n_defect": 84,
+          "by_defect_type": {
+            "rough": 0.9494949494949495,
+            "oil": 0.7996632996632996,
+            "crack": 0.9982174688057042,
+            "glue_strip": 0.8653198653198653,
+            "gray_stroke": 0.9109848484848485
+          },
+          "mean_fqs_normal": 9.444097870111023,
+          "mean_fqs_defect": 19.31898935769981
+        },
+        "toothbrush": {
+          "auroc": 0.8399549243629065,
+          "auroc_ci_lo": 0.6862143613554903,
+          "auroc_ci_hi": 0.9563020833333331,
+          "n_normal": 12,
+          "n_defect": 30,
+          "by_defect_type": {
+            "defective": 0.8388888888888889
+          },
+          "mean_fqs_normal": 83.66526758271134,
+          "mean_fqs_defect": 151.955848757853
+        },
+        "transistor": {
+          "auroc": 0.6993324380523518,
+          "auroc_ci_lo": 0.5834359276279114,
+          "auroc_ci_hi": 0.8013794567062817,
+          "n_normal": 60,
+          "n_defect": 40,
+          "by_defect_type": {
+            "misplaced": 0.9216666666666667,
+            "bent_lead": 0.71,
+            "damaged_case": 0.5533333333333335,
+            "cut_lead": 0.61
+          },
+          "mean_fqs_normal": 9.760735234804764,
+          "mean_fqs_defect": 13.987205035500631
+        },
+        "wood": {
+          "auroc": 0.9145162315130543,
+          "auroc_ci_lo": 0.8472837475185648,
+          "auroc_ci_hi": 0.9659340659340659,
+          "n_normal": 19,
+          "n_defect": 60,
+          "by_defect_type": {
+            "hole": 1.0,
+            "scratch": 0.9699248120300752,
+            "liquid": 0.7631578947368421,
+            "color": 0.7302631578947368,
+            "combined": 1.0
+          },
+          "mean_fqs_normal": 11.03765880109699,
+          "mean_fqs_defect": 37.460818690339565
+        },
+        "zipper": {
+          "auroc": 0.9240144219684686,
+          "auroc_ci_lo": 0.8801922225909945,
+          "auroc_ci_hi": 0.9615390050876202,
+          "n_normal": 32,
+          "n_defect": 119,
+          "by_defect_type": {
+            "broken_teeth": 0.9144736842105263,
+            "rough": 0.9540441176470588,
+            "fabric_interior": 0.638671875,
+            "split_teeth": 0.9913194444444444,
+            "fabric_border": 0.9981617647058824,
+            "combined": 0.998046875,
+            "squeezed_teeth": 0.9609375
+          },
+          "mean_fqs_normal": 9.551894749042352,
+          "mean_fqs_defect": 14.295413318414573
+        }
+      },
+      "overall_auroc": 0.7015520135729805,
+      "overall_auroc_ci_lo": 0.6747860523192691,
+      "overall_auroc_ci_hi": 0.7287064956463143,
+      "mean_per_category_auroc": 0.7399428889585826,
+      "n_total_images": 1725
+    }
+  }
+}

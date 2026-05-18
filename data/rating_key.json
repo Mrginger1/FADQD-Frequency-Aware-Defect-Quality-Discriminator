@@ -1,0 +1,702 @@
+[
+  {
+    "id": "img_0000",
+    "rating": "",
+    "notes": "",
+    "cat": "grid",
+    "source": "real_normal"
+  },
+  {
+    "id": "img_0001",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "SD-gs12.0"
+  },
+  {
+    "id": "img_0002",
+    "rating": "",
+    "notes": "",
+    "cat": "metal_nut",
+    "source": "real_normal"
+  },
+  {
+    "id": "img_0003",
+    "rating": "",
+    "notes": "",
+    "cat": "metal_nut",
+    "source": "real_defect"
+  },
+  {
+    "id": "img_0004",
+    "rating": "",
+    "notes": "",
+    "cat": "bottle",
+    "source": "SD-gs7.5"
+  },
+  {
+    "id": "img_0005",
+    "rating": "",
+    "notes": "",
+    "cat": "hazelnut",
+    "source": "deg_noise_s3"
+  },
+  {
+    "id": "img_0006",
+    "rating": "",
+    "notes": "",
+    "cat": "screw",
+    "source": "real_defect"
+  },
+  {
+    "id": "img_0007",
+    "rating": "",
+    "notes": "",
+    "cat": "leather",
+    "source": "real_normal"
+  },
+  {
+    "id": "img_0008",
+    "rating": "",
+    "notes": "",
+    "cat": "bottle",
+    "source": "SD-gs1.0"
+  },
+  {
+    "id": "img_0009",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "SD-gs12.0"
+  },
+  {
+    "id": "img_0010",
+    "rating": "",
+    "notes": "",
+    "cat": "grid",
+    "source": "real_defect"
+  },
+  {
+    "id": "img_0011",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "SD-gs7.5"
+  },
+  {
+    "id": "img_0012",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "deg_noise_s3"
+  },
+  {
+    "id": "img_0013",
+    "rating": "",
+    "notes": "",
+    "cat": "hazelnut",
+    "source": "deg_noise_s3"
+  },
+  {
+    "id": "img_0014",
+    "rating": "",
+    "notes": "",
+    "cat": "capsule",
+    "source": "SD-gs7.5"
+  },
+  {
+    "id": "img_0015",
+    "rating": "",
+    "notes": "",
+    "cat": "screw",
+    "source": "deg_noise_s5"
+  },
+  {
+    "id": "img_0016",
+    "rating": "",
+    "notes": "",
+    "cat": "tile",
+    "source": "real_defect"
+  },
+  {
+    "id": "img_0017",
+    "rating": "",
+    "notes": "",
+    "cat": "capsule",
+    "source": "SD-gs3.0"
+  },
+  {
+    "id": "img_0018",
+    "rating": "",
+    "notes": "",
+    "cat": "tile",
+    "source": "real_normal"
+  },
+  {
+    "id": "img_0019",
+    "rating": "",
+    "notes": "",
+    "cat": "capsule",
+    "source": "real_defect"
+  },
+  {
+    "id": "img_0020",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "deg_blur_s3"
+  },
+  {
+    "id": "img_0021",
+    "rating": "",
+    "notes": "",
+    "cat": "capsule",
+    "source": "SD-gs3.0"
+  },
+  {
+    "id": "img_0022",
+    "rating": "",
+    "notes": "",
+    "cat": "bottle",
+    "source": "SD-gs1.0"
+  },
+  {
+    "id": "img_0023",
+    "rating": "",
+    "notes": "",
+    "cat": "carpet",
+    "source": "deg_jpeg_s5"
+  },
+  {
+    "id": "img_0024",
+    "rating": "",
+    "notes": "",
+    "cat": "grid",
+    "source": "real_normal"
+  },
+  {
+    "id": "img_0025",
+    "rating": "",
+    "notes": "",
+    "cat": "metal_nut",
+    "source": "deg_blur_s3"
+  },
+  {
+    "id": "img_0026",
+    "rating": "",
+    "notes": "",
+    "cat": "grid",
+    "source": "real_defect"
+  },
+  {
+    "id": "img_0027",
+    "rating": "",
+    "notes": "",
+    "cat": "metal_nut",
+    "source": "deg_noise_s2"
+  },
+  {
+    "id": "img_0028",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "deg_blur_s1"
+  },
+  {
+    "id": "img_0029",
+    "rating": "",
+    "notes": "",
+    "cat": "capsule",
+    "source": "SD-gs12.0"
+  },
+  {
+    "id": "img_0030",
+    "rating": "",
+    "notes": "",
+    "cat": "screw",
+    "source": "deg_blur_s5"
+  },
+  {
+    "id": "img_0031",
+    "rating": "",
+    "notes": "",
+    "cat": "screw",
+    "source": "deg_blur_s2"
+  },
+  {
+    "id": "img_0032",
+    "rating": "",
+    "notes": "",
+    "cat": "carpet",
+    "source": "real_defect"
+  },
+  {
+    "id": "img_0033",
+    "rating": "",
+    "notes": "",
+    "cat": "leather",
+    "source": "deg_jpeg_s3"
+  },
+  {
+    "id": "img_0034",
+    "rating": "",
+    "notes": "",
+    "cat": "metal_nut",
+    "source": "real_defect"
+  },
+  {
+    "id": "img_0035",
+    "rating": "",
+    "notes": "",
+    "cat": "metal_nut",
+    "source": "deg_jpeg_s1"
+  },
+  {
+    "id": "img_0036",
+    "rating": "",
+    "notes": "",
+    "cat": "bottle",
+    "source": "SD-gs1.0"
+  },
+  {
+    "id": "img_0037",
+    "rating": "",
+    "notes": "",
+    "cat": "carpet",
+    "source": "real_normal"
+  },
+  {
+    "id": "img_0038",
+    "rating": "",
+    "notes": "",
+    "cat": "bottle",
+    "source": "real_normal"
+  },
+  {
+    "id": "img_0039",
+    "rating": "",
+    "notes": "",
+    "cat": "capsule",
+    "source": "SD-gs7.5"
+  },
+  {
+    "id": "img_0040",
+    "rating": "",
+    "notes": "",
+    "cat": "capsule",
+    "source": "SD-gs12.0"
+  },
+  {
+    "id": "img_0041",
+    "rating": "",
+    "notes": "",
+    "cat": "capsule",
+    "source": "deg_blur_s3"
+  },
+  {
+    "id": "img_0042",
+    "rating": "",
+    "notes": "",
+    "cat": "carpet",
+    "source": "real_defect"
+  },
+  {
+    "id": "img_0043",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "deg_jpeg_s2"
+  },
+  {
+    "id": "img_0044",
+    "rating": "",
+    "notes": "",
+    "cat": "capsule",
+    "source": "deg_jpeg_s2"
+  },
+  {
+    "id": "img_0045",
+    "rating": "",
+    "notes": "",
+    "cat": "metal_nut",
+    "source": "deg_blur_s1"
+  },
+  {
+    "id": "img_0046",
+    "rating": "",
+    "notes": "",
+    "cat": "capsule",
+    "source": "SD-gs12.0"
+  },
+  {
+    "id": "img_0047",
+    "rating": "",
+    "notes": "",
+    "cat": "hazelnut",
+    "source": "deg_jpeg_s1"
+  },
+  {
+    "id": "img_0048",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "SD-gs1.0"
+  },
+  {
+    "id": "img_0049",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "SD-gs12.0"
+  },
+  {
+    "id": "img_0050",
+    "rating": "",
+    "notes": "",
+    "cat": "bottle",
+    "source": "deg_noise_s3"
+  },
+  {
+    "id": "img_0051",
+    "rating": "",
+    "notes": "",
+    "cat": "leather",
+    "source": "deg_blur_s1"
+  },
+  {
+    "id": "img_0052",
+    "rating": "",
+    "notes": "",
+    "cat": "capsule",
+    "source": "deg_blur_s2"
+  },
+  {
+    "id": "img_0053",
+    "rating": "",
+    "notes": "",
+    "cat": "screw",
+    "source": "deg_jpeg_s2"
+  },
+  {
+    "id": "img_0054",
+    "rating": "",
+    "notes": "",
+    "cat": "metal_nut",
+    "source": "deg_blur_s3"
+  },
+  {
+    "id": "img_0055",
+    "rating": "",
+    "notes": "",
+    "cat": "bottle",
+    "source": "SD-gs1.0"
+  },
+  {
+    "id": "img_0056",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "real_defect"
+  },
+  {
+    "id": "img_0057",
+    "rating": "",
+    "notes": "",
+    "cat": "carpet",
+    "source": "deg_noise_s1"
+  },
+  {
+    "id": "img_0058",
+    "rating": "",
+    "notes": "",
+    "cat": "bottle",
+    "source": "SD-gs12.0"
+  },
+  {
+    "id": "img_0059",
+    "rating": "",
+    "notes": "",
+    "cat": "capsule",
+    "source": "SD-gs1.0"
+  },
+  {
+    "id": "img_0060",
+    "rating": "",
+    "notes": "",
+    "cat": "capsule",
+    "source": "SD-gs12.0"
+  },
+  {
+    "id": "img_0061",
+    "rating": "",
+    "notes": "",
+    "cat": "grid",
+    "source": "real_defect"
+  },
+  {
+    "id": "img_0062",
+    "rating": "",
+    "notes": "",
+    "cat": "carpet",
+    "source": "deg_blur_s2"
+  },
+  {
+    "id": "img_0063",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "SD-gs7.5"
+  },
+  {
+    "id": "img_0064",
+    "rating": "",
+    "notes": "",
+    "cat": "hazelnut",
+    "source": "deg_blur_s1"
+  },
+  {
+    "id": "img_0065",
+    "rating": "",
+    "notes": "",
+    "cat": "leather",
+    "source": "deg_noise_s2"
+  },
+  {
+    "id": "img_0066",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "SD-gs7.5"
+  },
+  {
+    "id": "img_0067",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "SD-gs3.0"
+  },
+  {
+    "id": "img_0068",
+    "rating": "",
+    "notes": "",
+    "cat": "grid",
+    "source": "deg_blur_s1"
+  },
+  {
+    "id": "img_0069",
+    "rating": "",
+    "notes": "",
+    "cat": "carpet",
+    "source": "deg_jpeg_s2"
+  },
+  {
+    "id": "img_0070",
+    "rating": "",
+    "notes": "",
+    "cat": "carpet",
+    "source": "real_defect"
+  },
+  {
+    "id": "img_0071",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "deg_noise_s5"
+  },
+  {
+    "id": "img_0072",
+    "rating": "",
+    "notes": "",
+    "cat": "bottle",
+    "source": "real_defect"
+  },
+  {
+    "id": "img_0073",
+    "rating": "",
+    "notes": "",
+    "cat": "capsule",
+    "source": "deg_blur_s1"
+  },
+  {
+    "id": "img_0074",
+    "rating": "",
+    "notes": "",
+    "cat": "metal_nut",
+    "source": "deg_jpeg_s2"
+  },
+  {
+    "id": "img_0075",
+    "rating": "",
+    "notes": "",
+    "cat": "tile",
+    "source": "real_defect"
+  },
+  {
+    "id": "img_0076",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "SD-gs7.5"
+  },
+  {
+    "id": "img_0077",
+    "rating": "",
+    "notes": "",
+    "cat": "capsule",
+    "source": "deg_jpeg_s2"
+  },
+  {
+    "id": "img_0078",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "real_normal"
+  },
+  {
+    "id": "img_0079",
+    "rating": "",
+    "notes": "",
+    "cat": "tile",
+    "source": "real_normal"
+  },
+  {
+    "id": "img_0080",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "SD-gs1.0"
+  },
+  {
+    "id": "img_0081",
+    "rating": "",
+    "notes": "",
+    "cat": "leather",
+    "source": "real_defect"
+  },
+  {
+    "id": "img_0082",
+    "rating": "",
+    "notes": "",
+    "cat": "screw",
+    "source": "real_defect"
+  },
+  {
+    "id": "img_0083",
+    "rating": "",
+    "notes": "",
+    "cat": "hazelnut",
+    "source": "deg_blur_s1"
+  },
+  {
+    "id": "img_0084",
+    "rating": "",
+    "notes": "",
+    "cat": "screw",
+    "source": "deg_jpeg_s3"
+  },
+  {
+    "id": "img_0085",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "SD-gs1.0"
+  },
+  {
+    "id": "img_0086",
+    "rating": "",
+    "notes": "",
+    "cat": "metal_nut",
+    "source": "deg_blur_s1"
+  },
+  {
+    "id": "img_0087",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "SD-gs3.0"
+  },
+  {
+    "id": "img_0088",
+    "rating": "",
+    "notes": "",
+    "cat": "hazelnut",
+    "source": "real_normal"
+  },
+  {
+    "id": "img_0089",
+    "rating": "",
+    "notes": "",
+    "cat": "grid",
+    "source": "deg_noise_s1"
+  },
+  {
+    "id": "img_0090",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "deg_jpeg_s2"
+  },
+  {
+    "id": "img_0091",
+    "rating": "",
+    "notes": "",
+    "cat": "bottle",
+    "source": "SD-gs12.0"
+  },
+  {
+    "id": "img_0092",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "SD-gs3.0"
+  },
+  {
+    "id": "img_0093",
+    "rating": "",
+    "notes": "",
+    "cat": "leather",
+    "source": "real_defect"
+  },
+  {
+    "id": "img_0094",
+    "rating": "",
+    "notes": "",
+    "cat": "carpet",
+    "source": "deg_noise_s1"
+  },
+  {
+    "id": "img_0095",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "deg_jpeg_s5"
+  },
+  {
+    "id": "img_0096",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "SD-gs1.0"
+  },
+  {
+    "id": "img_0097",
+    "rating": "",
+    "notes": "",
+    "cat": "cable",
+    "source": "real_defect"
+  },
+  {
+    "id": "img_0098",
+    "rating": "",
+    "notes": "",
+    "cat": "carpet",
+    "source": "real_defect"
+  },
+  {
+    "id": "img_0099",
+    "rating": "",
+    "notes": "",
+    "cat": "capsule",
+    "source": "real_defect"
+  }
+]

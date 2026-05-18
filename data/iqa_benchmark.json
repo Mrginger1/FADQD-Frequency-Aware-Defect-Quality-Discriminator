@@ -1,0 +1,121 @@
+{
+  "experiment": "E7_iqa_comparison",
+  "n_images": 100,
+  "n_metrics": 12,
+  "discrimination_auroc": {
+    "fqs": {
+      "auroc": 0.9495238095238094,
+      "direction": "normal"
+    },
+    "laplacian_var": {
+      "auroc": 0.6361904761904762,
+      "direction": "reversed"
+    },
+    "tenengrad": {
+      "auroc": 0.6504761904761904,
+      "direction": "reversed"
+    },
+    "brenner": {
+      "auroc": 0.6290476190476191,
+      "direction": "reversed"
+    },
+    "rms_contrast": {
+      "auroc": 0.651904761904762,
+      "direction": "normal"
+    },
+    "michelson": {
+      "auroc": 0.7519047619047619,
+      "direction": "normal"
+    },
+    "noise_est": {
+      "auroc": 0.75,
+      "direction": "reversed"
+    },
+    "hf_energy_ratio": {
+      "auroc": 0.7161904761904762,
+      "direction": "reversed"
+    },
+    "spectral_entropy": {
+      "auroc": 0.6128571428571429,
+      "direction": "normal"
+    },
+    "spectral_flatness": {
+      "auroc": 0.6366666666666667,
+      "direction": "reversed"
+    },
+    "img_entropy": {
+      "auroc": 0.5742857142857143,
+      "direction": "normal"
+    },
+    "local_ent_var": {
+      "auroc": 0.6761904761904762,
+      "direction": "normal"
+    }
+  },
+  "human_correlation": {
+    "fqs": {
+      "rho": -0.39306312302376634,
+      "p": 5.2258363137085486e-05
+    },
+    "laplacian_var": {
+      "rho": 0.22295016229036463,
+      "p": 0.025773053404348014
+    },
+    "tenengrad": {
+      "rho": 0.1646957736495526,
+      "p": 0.10153570266268404
+    },
+    "brenner": {
+      "rho": 0.1828798877069324,
+      "p": 0.06857676795180195
+    },
+    "rms_contrast": {
+      "rho": 0.05162331682579941,
+      "p": 0.6099932054555814
+    },
+    "michelson": {
+      "rho": -0.1998027166925219,
+      "p": 0.04625577483215254
+    },
+    "noise_est": {
+      "rho": 0.33233265110048144,
+      "p": 0.0007298973969267469
+    },
+    "hf_energy_ratio": {
+      "rho": 0.3333532805510618,
+      "p": 0.0007012111525389819
+    },
+    "spectral_entropy": {
+      "rho": 0.037056700051837296,
+      "p": 0.7143398413152808
+    },
+    "spectral_flatness": {
+      "rho": 0.2911571978812138,
+      "p": 0.0032935884903485145
+    },
+    "img_entropy": {
+      "rho": -0.2787224284211856,
+      "p": 0.004984158624206022
+    },
+    "local_ent_var": {
+      "rho": -0.07373292877002632,
+      "p": 0.4659695928526063
+    }
+  },
+  "speed_ms": {
+    "fqs": 14.600150268524885,
+    "laplacian_var": 0.8037192188203335,
+    "tenengrad": 1.4377392083406448,
+    "brenner": 0.2531849406659603,
+    "rms_contrast": 0.18699064385145903,
+    "michelson": 0.1297855656594038,
+    "noise_est": 0.619422197341919,
+    "hf_energy_ratio": 1.4963582763448358,
+    "spectral_entropy": 2.0818195678293705,
+    "spectral_flatness": 1.9414063123986125,
+    "img_entropy": 0.8433932065963745,
+    "local_ent_var": 4.897935492917895
+  },
+  "fqs_discrimination_rank": 1,
+  "fqs_human_corr_rank": 1
+}
