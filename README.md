@@ -250,7 +250,7 @@ See the paper for a complete discussion.
 @article{jiang2025fadqd,
   title={Frequency-Discrepancy Scoring and VLM-Based Evaluation for Industrial Defect Generation},
   author={Jiang, Ruibo and Chen, Jiaxin and Liu, Shouqiang},
-  note={Under review},
+  note={在投论文},
   year={2025}
 }
 ```
